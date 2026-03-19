@@ -1,0 +1,173 @@
+============================================================
+ATTENTION ANALYSIS SUMMARY
+============================================================
+
+Case 9:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0930
+  melan: 0.8913
+  sox10: 0.0158
+
+Case 16:
+----------------------------------------
+Most attended stain: h&e
+
+Stain-level attention:
+  h&e: 1.0000
+
+Case 26:
+----------------------------------------
+Most attended stain: h&e
+
+Stain-level attention:
+  h&e: 0.5945
+  melan: 0.1011
+  sox10: 0.3044
+
+Case 32:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.1124
+  melan: 0.5420
+  sox10: 0.3456
+
+Case 40:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0025
+  melan: 0.9870
+  sox10: 0.0105
+
+Case 45:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0227
+  melan: 0.7185
+  sox10: 0.2588
+
+Case 50:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0172
+  melan: 0.9674
+  sox10: 0.0154
+
+Case 55:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0835
+  melan: 0.9131
+  sox10: 0.0033
+
+Case 60:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0266
+  melan: 0.9201
+  sox10: 0.0533
+
+Case 67:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0038
+  melan: 0.9888
+  sox10: 0.0074
+
+Case 73:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0009
+  melan: 0.9972
+  sox10: 0.0019
+
+Case 82:
+----------------------------------------
+Most attended stain: sox10
+
+Stain-level attention:
+  h&e: 0.0438
+  melan: 0.3695
+  sox10: 0.5867
+
+Case 86:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.0693
+  melan: 0.8980
+  sox10: 0.0327
+
+Case 91:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.2269
+  melan: 0.7500
+  sox10: 0.0231
+
+Case 99:
+----------------------------------------
+Most attended stain: h&e
+
+Stain-level attention:
+  h&e: 0.6613
+  melan: 0.3344
+  sox10: 0.0043
+
+Case 101:
+----------------------------------------
+Most attended stain: melan
+
+Stain-level attention:
+  h&e: 0.2232
+  melan: 0.7561
+  sox10: 0.0206
+
+Case 109:
+----------------------------------------
+Most attended stain: h&e
+
+Stain-level attention:
+  h&e: 0.8493
+  melan: 0.0270
+  sox10: 0.1238
+
+Case 110:
+----------------------------------------
+Most attended stain: h&e
+
+Stain-level attention:
+  h&e: 0.6813
+  melan: 0.0423
+  sox10: 0.2764
+
+Case 111:
+----------------------------------------
+Most attended stain: sox10
+
+Stain-level attention:
+  h&e: 0.3031
+  melan: 0.2400
+  sox10: 0.4569
+
